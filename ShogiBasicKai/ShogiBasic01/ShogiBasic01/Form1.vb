@@ -1143,6 +1143,11 @@ Public Class Form1
                 koma_position_score(m, n) = 0 '(n Mod 9) * HIGH_POSITION_SCORE
             Next
         Next
+        For m = 0 To KOMA_KIND - 1 Step 1
+            For n = 0 To KOMA_POS - 1 Step 1
+                koma_position_score(m, n) = Rnd(50)
+            Next
+        Next
         '穴熊定跡
         koma_position_score(22, 0) = 100
         koma_position_score(22, 1) = 40

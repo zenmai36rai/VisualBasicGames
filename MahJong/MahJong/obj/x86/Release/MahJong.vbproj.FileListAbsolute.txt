@@ -10,3 +10,15 @@ C:\Users\USER\Documents\Visual Studio 2010\Projects\MahJong\MahJong\obj\x86\Rele
 C:\Users\USER\Documents\Visual Studio 2010\Projects\MahJong\MahJong\obj\x86\Release\MahJong.pdb
 C:\Users\USER\Documents\Visual Studio 2010\Projects\MahJong\MahJong\obj\x86\Release\WindowsApplication1.Form2.resources
 C:\Users\USER\Documents\Visual Studio 2010\Projects\MahJong\MahJong\obj\x86\Release\WindowsApplication1.Mahjong.resources
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\bin\Release\MahJong.exe
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\bin\Release\MahJong.pdb
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\bin\Release\MahJong.xml
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\MahJong.vbprojAssemblyReference.cache
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\WindowsApplication1.Mahjong.resources
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\WindowsApplication1.Form2.resources
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\WindowsApplication1.Resources.resources
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\MahJong.vbproj.GenerateResource.cache
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\MahJong.vbproj.CoreCompileInputs.cache
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\MahJong.exe
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\MahJong.xml
+C:\Users\宮澤 郷介\source\repos\zenmai36rai\VisualBasicGames\MahJong\MahJong\obj\x86\Release\MahJong.pdb
